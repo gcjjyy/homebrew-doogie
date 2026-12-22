@@ -1,9 +1,9 @@
 cask "doogie-mac" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.5.1"
-  sha256 arm:   "95ae756986166bb432e0a242deffe5c61e062334e093b0656380238a3dd631f4",
-         intel: "7de3b28c317edfde0931d1acfc41268f030e373541ff975f726e4a3e40f26ba4"
+  version "1.5.2"
+  sha256 arm:   "7f082f4d3f49961c2290c5e388aa99d614702b5bd97cd4f75e1d89c3027abbd4",
+         intel: "d53a0e5a65d084fd538c9929068b688dcab6305988a76b6e718a0e3830a373d0"
 
   url "https://github.com/gcjjyy/doogie-mac/releases/download/v#{version}/doogie-desktop-macos-#{arch}.zip"
   name "Doogie Launcher"
